@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: etec-computacao-nuvem-mtec-site
+    runtime: static
+    staticPublishPath: .
+    autoDeployTrigger: commit
+
